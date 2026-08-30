@@ -1,0 +1,9 @@
+{
+  "name": "music-new",
+  "version": "0.1.6",
+  "title": "New Music for nice gameplay",
+  "author": "VA",
+  "description": "If you need more than vanilla music to hear. About 200 tracks",
+  "factorio_version": "2.0",
+  "dependencies": ["base"]
+}
