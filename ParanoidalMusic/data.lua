@@ -1,4 +1,4 @@
-data:extend(
+local tracks =
 {
   {
     type = "ambient-sound",
@@ -2091,4 +2091,19 @@ data:extend(
       filename = "__ParanoidalMusic__/drd/venus_theory-icarus.ogg"
     }
   }
-})
+}
+
+if settings.startup["ParanoidalMusic-streamer-mode"].value then
+  local streamer_tracks = require("__ParanoidalMusic__.tracks").streamer
+
+  local filtered_tracks = {}
+  for _, track in ipairs(tracks) do
+    local filename = track.sound.filename:match("([^/]+)$")
+    if streamer_tracks[filename] then
+      table.insert(filtered_tracks, track)
+    end
+  end
+  tracks = filtered_tracks
+end
+
+data:extend(tracks)
