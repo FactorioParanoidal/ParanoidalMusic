@@ -7,7 +7,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Cataclysm-08.ogg"
+      filename = "__ParanoidalMusic__/drd/Cataclysm-08.ogg"
     }
   },
   {
@@ -17,7 +17,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Jahawi-FromNairobitoLondon.ogg"
+      filename = "__ParanoidalMusic__/drd/Jahawi-FromNairobitoLondon.ogg"
     }
   },
   {
@@ -27,7 +27,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Maxxess-Fieberwahn.ogg"
+      filename = "__ParanoidalMusic__/drd/Maxxess-Fieberwahn.ogg"
     }
   },
   {
@@ -37,7 +37,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/23-matt_fax-firelightshadow_camp_(diversion_remix).ogg"
+      filename = "__ParanoidalMusic__/drd/23-matt_fax-firelightshadow_camp_(diversion_remix).ogg"
     }
   },
   {
@@ -47,7 +47,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AlexeyV-3rdDream.ogg"
+      filename = "__ParanoidalMusic__/drd/AlexeyV-3rdDream.ogg"
     }
   },
   {
@@ -57,7 +57,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AlphaState-DoYouDream.ogg"
+      filename = "__ParanoidalMusic__/drd/AlphaState-DoYouDream.ogg"
     }
   },
   {
@@ -67,7 +67,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AstronautApe-Intro2012.ogg"
+      filename = "__ParanoidalMusic__/drd/AstronautApe-Intro2012.ogg"
     }
   },
   {
@@ -77,7 +77,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AstronautApe-MirSpaceStation.ogg"
+      filename = "__ParanoidalMusic__/drd/AstronautApe-MirSpaceStation.ogg"
     }
   },
   {
@@ -87,7 +87,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AstronautApe-Sputnik.ogg"
+      filename = "__ParanoidalMusic__/drd/AstronautApe-Sputnik.ogg"
     }
   },
   {
@@ -97,7 +97,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AstronautApe-TakeOff.ogg"
+      filename = "__ParanoidalMusic__/drd/AstronautApe-TakeOff.ogg"
     }
   },
   {
@@ -107,7 +107,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AstronautApe-StarsAroundMe.ogg"
+      filename = "__ParanoidalMusic__/drd/AstronautApe-StarsAroundMe.ogg"
     }
   },
   {
@@ -117,7 +117,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AstronautApe-HighAboveTheClouds.ogg"
+      filename = "__ParanoidalMusic__/drd/AstronautApe-HighAboveTheClouds.ogg"
     }
   },
   {
@@ -127,7 +127,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AstronautApe-TenMinutesEternity.ogg"
+      filename = "__ParanoidalMusic__/drd/AstronautApe-TenMinutesEternity.ogg"
     }
   },
   {
@@ -137,7 +137,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/ATB-Time.ogg"
+      filename = "__ParanoidalMusic__/drd/ATB-Time.ogg"
     }
   },
   {
@@ -147,7 +147,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/bed2.ogg"
+      filename = "__ParanoidalMusic__/drd/bed2.ogg"
     }
   },
   {
@@ -157,7 +157,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Blufeld-ICantLetGo.ogg"
+      filename = "__ParanoidalMusic__/drd/Blufeld-ICantLetGo.ogg"
     }
   },
   {
@@ -167,7 +167,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Cataclysm-08.ogg"
+      filename = "__ParanoidalMusic__/drd/Cataclysm-08.ogg"
     }
   },
   {
@@ -177,7 +177,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CnC3-AlienSubstance.ogg"
+      filename = "__ParanoidalMusic__/drd/CnC3-AlienSubstance.ogg"
     }
   },
   {
@@ -187,7 +187,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CnC3-BaseRepairs.ogg"
+      filename = "__ParanoidalMusic__/drd/CnC3-BaseRepairs.ogg"
     }
   },
   {
@@ -197,7 +197,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CnC3-BlackDawn.ogg"
+      filename = "__ParanoidalMusic__/drd/CnC3-BlackDawn.ogg"
     }
   },
   {
@@ -207,7 +207,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CnC3-DefenseLine.ogg"
+      filename = "__ParanoidalMusic__/drd/CnC3-DefenseLine.ogg"
     }
   },
   {
@@ -217,7 +217,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CnC3-Intelligence.ogg"
+      filename = "__ParanoidalMusic__/drd/CnC3-Intelligence.ogg"
     }
   },
   {
@@ -227,7 +227,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CnC3-MainMenuTheme.ogg"
+      filename = "__ParanoidalMusic__/drd/CnC3-MainMenuTheme.ogg"
     }
   },
   {
@@ -237,7 +237,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CnC3-ResearchInitiative.ogg"
+      filename = "__ParanoidalMusic__/drd/CnC3-ResearchInitiative.ogg"
     }
   },
   {
@@ -247,7 +247,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CnC3-YellowDawn.ogg"
+      filename = "__ParanoidalMusic__/drd/CnC3-YellowDawn.ogg"
     }
   },
   {
@@ -257,7 +257,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DeusEx-Prague03Ambient.ogg"
+      filename = "__ParanoidalMusic__/drd/DeusEx-Prague03Ambient.ogg"
     }
   },
   {
@@ -267,7 +267,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Dryft-BlueWindows.ogg"
+      filename = "__ParanoidalMusic__/drd/Dryft-BlueWindows.ogg"
     }
   },
   {
@@ -277,7 +277,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Dryft-TheseWalls.ogg"
+      filename = "__ParanoidalMusic__/drd/Dryft-TheseWalls.ogg"
     }
   },
   {
@@ -287,7 +287,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-AllWhichWasLostHasNowBeenRegained.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-AllWhichWasLostHasNowBeenRegained.ogg"
     }
   },
   {
@@ -297,7 +297,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-Apocrypha.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-Apocrypha.ogg"
     }
   },
   {
@@ -307,7 +307,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-Dominion.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-Dominion.ogg"
     }
   },
   {
@@ -317,7 +317,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-DoYouKnowWhereYouAre.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-DoYouKnowWhereYouAre.ogg"
     }
   },
   {
@@ -327,7 +327,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-ISawYourShip.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-ISawYourShip.ogg"
     }
   },
   {
@@ -337,7 +337,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-ItEndsHere.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-ItEndsHere.ogg"
     }
   },
   {
@@ -347,7 +347,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-LearningFromThePast.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-LearningFromThePast.ogg"
     }
   },
   {
@@ -357,7 +357,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-Odyssey.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-Odyssey.ogg"
     }
   },
   {
@@ -367,7 +367,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-PreciousOre.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-PreciousOre.ogg"
     }
   },
   {
@@ -377,7 +377,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-QuaesitumFinished.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-QuaesitumFinished.ogg"
     }
   },
   {
@@ -387,7 +387,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-Revelations.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-Revelations.ogg"
     }
   },
   {
@@ -397,7 +397,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-RoseOfVictory.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-RoseOfVictory.ogg"
     }
   },
   {
@@ -407,7 +407,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-ShiftingTheBalanceOfPower.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-ShiftingTheBalanceOfPower.ogg"
     }
   },
   {
@@ -417,7 +417,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EVEOnline-TimesOfSanguinity.ogg"
+      filename = "__ParanoidalMusic__/drd/EVEOnline-TimesOfSanguinity.ogg"
     }
   },
   {
@@ -427,7 +427,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/TheExpanse-INeedARide.ogg"
+      filename = "__ParanoidalMusic__/drd/TheExpanse-INeedARide.ogg"
     }
   },
   {
@@ -437,7 +437,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/TheExpanse-TheWar.ogg"
+      filename = "__ParanoidalMusic__/drd/TheExpanse-TheWar.ogg"
     }
   },
   {
@@ -447,7 +447,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Jahawi-FromNairobitoLondon.ogg"
+      filename = "__ParanoidalMusic__/drd/Jahawi-FromNairobitoLondon.ogg"
     }
   },
   {
@@ -457,7 +457,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Maxxess-Fieberwahn.ogg"
+      filename = "__ParanoidalMusic__/drd/Maxxess-Fieberwahn.ogg"
     }
   },
   {
@@ -467,7 +467,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/RA3-james_hannigan_-_a_robot-umt.ogg"
+      filename = "__ParanoidalMusic__/drd/RA3-james_hannigan_-_a_robot-umt.ogg"
     }
   },
   {
@@ -477,7 +477,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/RA3-SovietWinter.ogg"
+      filename = "__ParanoidalMusic__/drd/RA3-SovietWinter.ogg"
     }
   },
   {
@@ -487,7 +487,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/RA3-YurikoCombat2.ogg"
+      filename = "__ParanoidalMusic__/drd/RA3-YurikoCombat2.ogg"
     }
   },
   {
@@ -497,7 +497,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/RedAlert-BigFoot.ogg"
+      filename = "__ParanoidalMusic__/drd/RedAlert-BigFoot.ogg"
     }
   },
   {
@@ -507,7 +507,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/RedAlert-menu.ogg"
+      filename = "__ParanoidalMusic__/drd/RedAlert-menu.ogg"
     }
   },
   {
@@ -517,7 +517,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/RedAlertCounterstrike-Traction.ogg"
+      filename = "__ParanoidalMusic__/drd/RedAlertCounterstrike-Traction.ogg"
     }
   },
   {
@@ -527,7 +527,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/RedAlertCounterstrike-UnderlyingThoughts.ogg"
+      filename = "__ParanoidalMusic__/drd/RedAlertCounterstrike-UnderlyingThoughts.ogg"
     }
   },
   {
@@ -537,7 +537,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/RedAlertCounterstrike-VoiceRhythm2.ogg"
+      filename = "__ParanoidalMusic__/drd/RedAlertCounterstrike-VoiceRhythm2.ogg"
     }
   },
   {
@@ -547,7 +547,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/SolarFields-TheMissing.ogg"
+      filename = "__ParanoidalMusic__/drd/SolarFields-TheMissing.ogg"
     }
   },
   {
@@ -557,7 +557,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/SolarFields-Breeze.ogg"
+      filename = "__ParanoidalMusic__/drd/SolarFields-Breeze.ogg"
     }
   },
   {
@@ -567,7 +567,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/SolarFields-ConfusionIllusion.ogg"
+      filename = "__ParanoidalMusic__/drd/SolarFields-ConfusionIllusion.ogg"
     }
   },
   {
@@ -577,7 +577,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/SolarFields-Discovering.ogg"
+      filename = "__ParanoidalMusic__/drd/SolarFields-Discovering.ogg"
     }
   },
   {
@@ -587,7 +587,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/SolarFields-Dust.ogg"
+      filename = "__ParanoidalMusic__/drd/SolarFields-Dust.ogg"
     }
   },
   {
@@ -597,7 +597,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/SolarFields-Insum.ogg"
+      filename = "__ParanoidalMusic__/drd/SolarFields-Insum.ogg"
     }
   },
   {
@@ -607,7 +607,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/SolarFields-Sol.ogg"
+      filename = "__ParanoidalMusic__/drd/SolarFields-Sol.ogg"
     }
   },
   {
@@ -617,7 +617,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/StarCraft-FuryOfTheXelNaga-cutted.ogg"
+      filename = "__ParanoidalMusic__/drd/StarCraft-FuryOfTheXelNaga-cutted.ogg"
     }
   },
   {
@@ -627,7 +627,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/StarCraft-MainTitle.ogg"
+      filename = "__ParanoidalMusic__/drd/StarCraft-MainTitle.ogg"
     }
   },
   {
@@ -637,7 +637,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/StarCraft-Protoss1.ogg"
+      filename = "__ParanoidalMusic__/drd/StarCraft-Protoss1.ogg"
     }
   },
   {
@@ -647,7 +647,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/StarCraft-Protoss2.ogg"
+      filename = "__ParanoidalMusic__/drd/StarCraft-Protoss2.ogg"
     }
   },
   {
@@ -657,7 +657,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/StarCraft-Protoss3.ogg"
+      filename = "__ParanoidalMusic__/drd/StarCraft-Protoss3.ogg"
     }
   },
   {
@@ -667,7 +667,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/StarCraft-ProtossReadyRoom.ogg"
+      filename = "__ParanoidalMusic__/drd/StarCraft-ProtossReadyRoom.ogg"
     }
   },
   {
@@ -677,7 +677,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/StarCraft-Terran1.ogg"
+      filename = "__ParanoidalMusic__/drd/StarCraft-Terran1.ogg"
     }
   },
   {
@@ -687,7 +687,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/StarCraft-Terran2.ogg"
+      filename = "__ParanoidalMusic__/drd/StarCraft-Terran2.ogg"
     }
   },
   {
@@ -697,7 +697,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/StarCraft-Terran3.ogg"
+      filename = "__ParanoidalMusic__/drd/StarCraft-Terran3.ogg"
     }
   },
   {
@@ -707,7 +707,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/StarCraft-TheAscension.ogg"
+      filename = "__ParanoidalMusic__/drd/StarCraft-TheAscension.ogg"
     }
   },
   {
@@ -717,7 +717,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/StarCraft2-CollateralDamage.ogg"
+      filename = "__ParanoidalMusic__/drd/StarCraft2-CollateralDamage.ogg"
     }
   },
   {
@@ -727,7 +727,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/TiberianSun-DuskHour.ogg"
+      filename = "__ParanoidalMusic__/drd/TiberianSun-DuskHour.ogg"
     }
   },
   {
@@ -737,7 +737,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/TiberianSun-GDI_MAP_THEME.ogg"
+      filename = "__ParanoidalMusic__/drd/TiberianSun-GDI_MAP_THEME.ogg"
     }
   },
   {
@@ -747,7 +747,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/TiberianSun-IonStorm.ogg"
+      filename = "__ParanoidalMusic__/drd/TiberianSun-IonStorm.ogg"
     }
   },
   {
@@ -757,7 +757,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/TiberianSun-Timebomb.ogg"
+      filename = "__ParanoidalMusic__/drd/TiberianSun-Timebomb.ogg"
     }
   },
   {
@@ -767,7 +767,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/TiberianSun-Valves.ogg"
+      filename = "__ParanoidalMusic__/drd/TiberianSun-Valves.ogg"
     }
   },
   {
@@ -777,7 +777,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AstronautApe-BK42SpaceOutpost.ogg"
+      filename = "__ParanoidalMusic__/drd/AstronautApe-BK42SpaceOutpost.ogg"
     }
   },
   {
@@ -787,7 +787,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AstronautApe-MoonStationTraffic.ogg"
+      filename = "__ParanoidalMusic__/drd/AstronautApe-MoonStationTraffic.ogg"
     }
   },
   {
@@ -797,7 +797,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AstronautApe-StarshipEden.ogg"
+      filename = "__ParanoidalMusic__/drd/AstronautApe-StarshipEden.ogg"
     }
   },
   {
@@ -807,7 +807,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/TiberianSun-WhatLurks.ogg"
+      filename = "__ParanoidalMusic__/drd/TiberianSun-WhatLurks.ogg"
     }
   },
   {
@@ -817,7 +817,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/XCOMLegacy-BewareTheFaceless.ogg"
+      filename = "__ParanoidalMusic__/drd/XCOMLegacy-BewareTheFaceless.ogg"
     }
   },
   {
@@ -827,7 +827,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/XCOMLegacy-Blacksite.ogg"
+      filename = "__ParanoidalMusic__/drd/XCOMLegacy-Blacksite.ogg"
     }
   },
   {
@@ -837,7 +837,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/XCOMLegacy-DeathApproaches.ogg"
+      filename = "__ParanoidalMusic__/drd/XCOMLegacy-DeathApproaches.ogg"
     }
   },
   {
@@ -847,7 +847,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/XCOMLegacy-Geoscape.ogg"
+      filename = "__ParanoidalMusic__/drd/XCOMLegacy-Geoscape.ogg"
     }
   },
   {
@@ -857,7 +857,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/XCOMLegacy-Lost.ogg"
+      filename = "__ParanoidalMusic__/drd/XCOMLegacy-Lost.ogg"
     }
   },
   {
@@ -867,7 +867,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/XCOMLegacy-ScanningProtocol.ogg"
+      filename = "__ParanoidalMusic__/drd/XCOMLegacy-ScanningProtocol.ogg"
     }
   },
   {
@@ -877,7 +877,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Gaia-Amalthea.ogg"
+      filename = "__ParanoidalMusic__/drd/Gaia-Amalthea.ogg"
     }
   },
   {
@@ -887,7 +887,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Gaia-Metis.ogg"
+      filename = "__ParanoidalMusic__/drd/Gaia-Metis.ogg"
     }
   },
   {
@@ -897,7 +897,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Gaia-Thebe.ogg"
+      filename = "__ParanoidalMusic__/drd/Gaia-Thebe.ogg"
     }
   },
   {
@@ -907,7 +907,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Gaia-JupiterLX_S_2003J3.ogg"
+      filename = "__ParanoidalMusic__/drd/Gaia-JupiterLX_S_2003J3.ogg"
     }
   },
   {
@@ -917,7 +917,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/PRNRML-Zagadka1.ogg"
+      filename = "__ParanoidalMusic__/drd/PRNRML-Zagadka1.ogg"
     }
   },
   {
@@ -927,7 +927,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Maxxess-BlackSheep.ogg"
+      filename = "__ParanoidalMusic__/drd/Maxxess-BlackSheep.ogg"
     }
   },
   {
@@ -937,7 +937,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Maxxess-Blueroad.ogg"
+      filename = "__ParanoidalMusic__/drd/Maxxess-Blueroad.ogg"
     }
   },
   {
@@ -947,7 +947,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Maxxess-Miracle.ogg"
+      filename = "__ParanoidalMusic__/drd/Maxxess-Miracle.ogg"
     }
   },
   {
@@ -957,7 +957,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/InnerVisionLaboratory-SwarmPalace.ogg"
+      filename = "__ParanoidalMusic__/drd/InnerVisionLaboratory-SwarmPalace.ogg"
     }
   },
   {
@@ -967,7 +967,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/4lienetic-Eunoia.ogg"
+      filename = "__ParanoidalMusic__/drd/4lienetic-Eunoia.ogg"
     }
   },
   {
@@ -977,7 +977,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AK-Gone.ogg"
+      filename = "__ParanoidalMusic__/drd/AK-Gone.ogg"
     }
   },
   {
@@ -987,7 +987,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EndlessLegend-Geology.ogg"
+      filename = "__ParanoidalMusic__/drd/EndlessLegend-Geology.ogg"
     }
   },
   {
@@ -997,7 +997,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EndlessLegend-NomadicCities.ogg"
+      filename = "__ParanoidalMusic__/drd/EndlessLegend-NomadicCities.ogg"
     }
   },
   {
@@ -1007,7 +1007,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/VonnBoyd-YourTouch.ogg"
+      filename = "__ParanoidalMusic__/drd/VonnBoyd-YourTouch.ogg"
     }
   },
   {
@@ -1017,7 +1017,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AK-StandingTogether.ogg"
+      filename = "__ParanoidalMusic__/drd/AK-StandingTogether.ogg"
     }
   },
   {
@@ -1027,7 +1027,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DUNE-MyRoadLeadsintotheDesert.ogg"
+      filename = "__ParanoidalMusic__/drd/DUNE-MyRoadLeadsintotheDesert.ogg"
     }
   },
   {
@@ -1037,7 +1037,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DUNE-LeavingCaladan.ogg"
+      filename = "__ParanoidalMusic__/drd/DUNE-LeavingCaladan.ogg"
     }
   },
   {
@@ -1047,7 +1047,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DUNE-Sandstorm.ogg"
+      filename = "__ParanoidalMusic__/drd/DUNE-Sandstorm.ogg"
     }
   },
   {
@@ -1057,7 +1057,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DUNE-RipplesintheSand.ogg"
+      filename = "__ParanoidalMusic__/drd/DUNE-RipplesintheSand.ogg"
     }
   },
   {
@@ -1067,7 +1067,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/2Senses-SoulSearching.ogg"
+      filename = "__ParanoidalMusic__/drd/2Senses-SoulSearching.ogg"
     }
   },
   {
@@ -1077,7 +1077,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Trazer-Space.ogg"
+      filename = "__ParanoidalMusic__/drd/Trazer-Space.ogg"
     }
   },
   {
@@ -1087,7 +1087,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/HelloMeteor-SmokeNotturno.ogg"
+      filename = "__ParanoidalMusic__/drd/HelloMeteor-SmokeNotturno.ogg"
     }
   },
   {
@@ -1097,7 +1097,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Atmoswaves-PerAsperaAdAstra.ogg"
+      filename = "__ParanoidalMusic__/drd/Atmoswaves-PerAsperaAdAstra.ogg"
     }
   },
   {
@@ -1107,7 +1107,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Atmoswaves-Quasar.ogg"
+      filename = "__ParanoidalMusic__/drd/Atmoswaves-Quasar.ogg"
     }
   },
   {
@@ -1117,7 +1117,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/KarlCasey-TheCall.ogg"
+      filename = "__ParanoidalMusic__/drd/KarlCasey-TheCall.ogg"
     }
   },
   {
@@ -1127,7 +1127,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Philippe_Briand_Gabriel_Saban-Continuum.ogg"
+      filename = "__ParanoidalMusic__/drd/Philippe_Briand_Gabriel_Saban-Continuum.ogg"
     }
   },
   {
@@ -1137,7 +1137,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Philippe_Briand_Gabriel_Saban-No_Regrets.ogg"
+      filename = "__ParanoidalMusic__/drd/Philippe_Briand_Gabriel_Saban-No_Regrets.ogg"
     }
   },
   {
@@ -1147,7 +1147,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Sai_Cu-Everyday_Life.ogg"
+      filename = "__ParanoidalMusic__/drd/Sai_Cu-Everyday_Life.ogg"
     }
   },
   {
@@ -1157,7 +1157,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Sai_Cu-Future.ogg"
+      filename = "__ParanoidalMusic__/drd/Sai_Cu-Future.ogg"
     }
   },
   {
@@ -1167,7 +1167,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Sai_Cu-Searches.ogg"
+      filename = "__ParanoidalMusic__/drd/Sai_Cu-Searches.ogg"
     }
   },
   -- New music for Factorio Paranoidal v8
@@ -1178,7 +1178,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AbdomenBurst-Gargantua.ogg"
+      filename = "__ParanoidalMusic__/drd/AbdomenBurst-Gargantua.ogg"
     }
   },
   {
@@ -1188,7 +1188,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AlmostVanished-Hidden.ogg"
+      filename = "__ParanoidalMusic__/drd/AlmostVanished-Hidden.ogg"
     }
   },
   {
@@ -1198,7 +1198,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AndyLeech-TheJourney.ogg"
+      filename = "__ParanoidalMusic__/drd/AndyLeech-TheJourney.ogg"
     }
   },
   {
@@ -1208,7 +1208,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AndyLeech-Vanadis.ogg"
+      filename = "__ParanoidalMusic__/drd/AndyLeech-Vanadis.ogg"
     }
   },
   {
@@ -1218,7 +1218,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AnnaBMay-Observation.ogg"
+      filename = "__ParanoidalMusic__/drd/AnnaBMay-Observation.ogg"
     }
   },
   {
@@ -1228,7 +1228,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Applefish-PrimordialSoup.ogg"
+      filename = "__ParanoidalMusic__/drd/Applefish-PrimordialSoup.ogg"
     }
   },
   {
@@ -1238,7 +1238,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Au5-Cosmoscope.ogg"
+      filename = "__ParanoidalMusic__/drd/Au5-Cosmoscope.ogg"
     }
   },
   {
@@ -1248,7 +1248,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/BlutOwn-Elevate.ogg"
+      filename = "__ParanoidalMusic__/drd/BlutOwn-Elevate.ogg"
     }
   },
   {
@@ -1258,7 +1258,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CloudNoneDirect-AsTimeGoesBy.ogg"
+      filename = "__ParanoidalMusic__/drd/CloudNoneDirect-AsTimeGoesBy.ogg"
     }
   },
   {
@@ -1268,7 +1268,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DezzaLaurenlaimant-Ghost.ogg"
+      filename = "__ParanoidalMusic__/drd/DezzaLaurenlaimant-Ghost.ogg"
     }
   },
   {
@@ -1278,7 +1278,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Dhamika-Whispers.ogg"
+      filename = "__ParanoidalMusic__/drd/Dhamika-Whispers.ogg"
     }
   },
   {
@@ -1288,7 +1288,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Dinka-CrystalOfLife.ogg"
+      filename = "__ParanoidalMusic__/drd/Dinka-CrystalOfLife.ogg"
     }
   },
   {
@@ -1298,7 +1298,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Dinka-Temptation.ogg"
+      filename = "__ParanoidalMusic__/drd/Dinka-Temptation.ogg"
     }
   },
   {
@@ -1308,7 +1308,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EastOne-SmallStep.ogg"
+      filename = "__ParanoidalMusic__/drd/EastOne-SmallStep.ogg"
     }
   },
   {
@@ -1318,7 +1318,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/EmilianoSecchi-Stay.ogg"
+      filename = "__ParanoidalMusic__/drd/EmilianoSecchi-Stay.ogg"
     }
   },
   {
@@ -1328,7 +1328,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Fabbro-WinterAtmosphere.ogg"
+      filename = "__ParanoidalMusic__/drd/Fabbro-WinterAtmosphere.ogg"
     }
   },
   {
@@ -1338,7 +1338,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Harmonium-Synergy.ogg"
+      filename = "__ParanoidalMusic__/drd/Harmonium-Synergy.ogg"
     }
   },
   {
@@ -1348,7 +1348,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Irdi-Airborne.ogg"
+      filename = "__ParanoidalMusic__/drd/Irdi-Airborne.ogg"
     }
   },
   {
@@ -1358,7 +1358,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/JasonBarty-Montana.ogg"
+      filename = "__ParanoidalMusic__/drd/JasonBarty-Montana.ogg"
     }
   },
   {
@@ -1368,7 +1368,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Lauge-FrazilIce.ogg"
+      filename = "__ParanoidalMusic__/drd/Lauge-FrazilIce.ogg"
     }
   },
   {
@@ -1378,7 +1378,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Lauge-Sollys.ogg"
+      filename = "__ParanoidalMusic__/drd/Lauge-Sollys.ogg"
     }
   },
   {
@@ -1388,7 +1388,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/LiamThomas-Supernova.ogg"
+      filename = "__ParanoidalMusic__/drd/LiamThomas-Supernova.ogg"
     }
   },
   {
@@ -1398,7 +1398,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/LTNTaglo-Perception.ogg"
+      filename = "__ParanoidalMusic__/drd/LTNTaglo-Perception.ogg"
     }
   },
   {
@@ -1408,7 +1408,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Malibu-LostAtSea.ogg"
+      filename = "__ParanoidalMusic__/drd/Malibu-LostAtSea.ogg"
     }
   },
   {
@@ -1418,7 +1418,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/MARION-MindFlowers.ogg"
+      filename = "__ParanoidalMusic__/drd/MARION-MindFlowers.ogg"
     }
   },
   {
@@ -1428,7 +1428,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Marway-Typhoon.ogg"
+      filename = "__ParanoidalMusic__/drd/Marway-Typhoon.ogg"
     }
   },
   {
@@ -1438,7 +1438,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/MattEdwards-Sequence.ogg"
+      filename = "__ParanoidalMusic__/drd/MattEdwards-Sequence.ogg"
     }
   },
   {
@@ -1448,7 +1448,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Nomyn-LostMemories.ogg"
+      filename = "__ParanoidalMusic__/drd/Nomyn-LostMemories.ogg"
     }
   },
   {
@@ -1458,7 +1458,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Passenger10-TheFutureIsIntelligent.ogg"
+      filename = "__ParanoidalMusic__/drd/Passenger10-TheFutureIsIntelligent.ogg"
     }
   },
   {
@@ -1468,7 +1468,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/PeteBellisTommy-TreatMeRight.ogg"
+      filename = "__ParanoidalMusic__/drd/PeteBellisTommy-TreatMeRight.ogg"
     }
   },
   {
@@ -1478,7 +1478,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Proff-ForTheLastTime.ogg"
+      filename = "__ParanoidalMusic__/drd/Proff-ForTheLastTime.ogg"
     }
   },
   {
@@ -1488,7 +1488,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/SouthPole-OneLastGlimpse.ogg"
+      filename = "__ParanoidalMusic__/drd/SouthPole-OneLastGlimpse.ogg"
     }
   },
   {
@@ -1498,7 +1498,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Sublab-YourHands.ogg"
+      filename = "__ParanoidalMusic__/drd/Sublab-YourHands.ogg"
     }
   },
   {
@@ -1508,7 +1508,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/TimeAway-SandAsFarAsTheEyeCanSee.ogg"
+      filename = "__ParanoidalMusic__/drd/TimeAway-SandAsFarAsTheEyeCanSee.ogg"
     }
   },
   {
@@ -1518,7 +1518,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Victoriya-Lost.ogg"
+      filename = "__ParanoidalMusic__/drd/Victoriya-Lost.ogg"
     }
   },
   {
@@ -1528,7 +1528,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Warmth-Convex.ogg"
+      filename = "__ParanoidalMusic__/drd/Warmth-Convex.ogg"
     }
   },
   {
@@ -1538,7 +1538,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AlexanderVolosnikov-DaysThatPassedBy.ogg"
+      filename = "__ParanoidalMusic__/drd/AlexanderVolosnikov-DaysThatPassedBy.ogg"
     }
   },
   {
@@ -1548,7 +1548,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Altitude2.ogg"
+      filename = "__ParanoidalMusic__/drd/Altitude2.ogg"
     }
   },
   {
@@ -1558,7 +1558,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Andromedha-ToTheHorizonAndBack.ogg"
+      filename = "__ParanoidalMusic__/drd/Andromedha-ToTheHorizonAndBack.ogg"
     }
   },
   {
@@ -1568,7 +1568,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/ARMINA-Bigraham.ogg"
+      filename = "__ParanoidalMusic__/drd/ARMINA-Bigraham.ogg"
     }
   },
   {
@@ -1578,7 +1578,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Audioglider-Hyperloop.ogg"
+      filename = "__ParanoidalMusic__/drd/Audioglider-Hyperloop.ogg"
     }
   },
   {
@@ -1588,7 +1588,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/AzalehSublab-Cosmica.ogg"
+      filename = "__ParanoidalMusic__/drd/AzalehSublab-Cosmica.ogg"
     }
   },
   {
@@ -1598,7 +1598,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/BeSvendsen-CircleNASA.ogg"
+      filename = "__ParanoidalMusic__/drd/BeSvendsen-CircleNASA.ogg"
     }
   },
   {
@@ -1608,7 +1608,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Browncoat-AtAnEnd.ogg"
+      filename = "__ParanoidalMusic__/drd/Browncoat-AtAnEnd.ogg"
     }
   },
   {
@@ -1618,7 +1618,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-Lifeforms.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-Lifeforms.ogg"
     }
   },
   {
@@ -1628,7 +1628,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-ProtonElectron.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-ProtonElectron.ogg"
     }
   },
   {
@@ -1638,7 +1638,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-Supersede.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-Supersede.ogg"
     }
   },
   {
@@ -1648,7 +1648,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DanielTestas-Fuse.ogg"
+      filename = "__ParanoidalMusic__/drd/DanielTestas-Fuse.ogg"
     }
   },
   {
@@ -1658,7 +1658,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Dinka-MeaningfulStory.ogg"
+      filename = "__ParanoidalMusic__/drd/Dinka-MeaningfulStory.ogg"
     }
   },
   {
@@ -1668,7 +1668,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DUNE2-ATimeOfQuietBetweenTheStorms.ogg"
+      filename = "__ParanoidalMusic__/drd/DUNE2-ATimeOfQuietBetweenTheStorms.ogg"
     }
   },
   {
@@ -1678,7 +1678,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DUNE2-BeginningsAreSuchDelicateTimes.ogg"
+      filename = "__ParanoidalMusic__/drd/DUNE2-BeginningsAreSuchDelicateTimes.ogg"
     }
   },
   {
@@ -1688,7 +1688,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DUNE2-LisanAlGaib.ogg"
+      filename = "__ParanoidalMusic__/drd/DUNE2-LisanAlGaib.ogg"
     }
   },
   {
@@ -1698,7 +1698,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DUNE2-NeverLoseMe.ogg"
+      filename = "__ParanoidalMusic__/drd/DUNE2-NeverLoseMe.ogg"
     }
   },
   {
@@ -1708,7 +1708,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DUNE2-Seduction.ogg"
+      filename = "__ParanoidalMusic__/drd/DUNE2-Seduction.ogg"
     }
   },
   {
@@ -1718,7 +1718,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DUNE2-TheSietch.ogg"
+      filename = "__ParanoidalMusic__/drd/DUNE2-TheSietch.ogg"
     }
   },
   {
@@ -1728,7 +1728,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/DUNE2-YouFoughtWell.ogg"
+      filename = "__ParanoidalMusic__/drd/DUNE2-YouFoughtWell.ogg"
     }
   },
   {
@@ -1738,7 +1738,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/eenspire-CreatedYou.ogg"
+      filename = "__ParanoidalMusic__/drd/eenspire-CreatedYou.ogg"
     }
   },
   {
@@ -1748,7 +1748,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/BT-SeeYouOnTheOtherSide.ogg"
+      filename = "__ParanoidalMusic__/drd/BT-SeeYouOnTheOtherSide.ogg"
     }
   },
   {
@@ -1758,7 +1758,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Cell-FloatingRetention.ogg"
+      filename = "__ParanoidalMusic__/drd/Cell-FloatingRetention.ogg"
     }
   },
   {
@@ -1768,7 +1768,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Harax-Laeda.ogg"
+      filename = "__ParanoidalMusic__/drd/Harax-Laeda.ogg"
     }
   },
   {
@@ -1778,7 +1778,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-Tensor.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-Tensor.ogg"
     }
   },
   {
@@ -1788,7 +1788,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-Photosynthesis.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-Photosynthesis.ogg"
     }
   },
   {
@@ -1798,7 +1798,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-M.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-M.ogg"
     }
   },
   {
@@ -1808,7 +1808,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-Dodecahedron.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-Dodecahedron.ogg"
     }
   },
   {
@@ -1818,7 +1818,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-Abiogenesis.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-Abiogenesis.ogg"
     }
   },
   {
@@ -1828,7 +1828,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-Terpene.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-Terpene.ogg"
     }
   },
   {
@@ -1838,7 +1838,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-Derelicts.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-Derelicts.ogg"
     }
   },
   {
@@ -1848,7 +1848,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-CentralPlains.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-CentralPlains.ogg"
     }
   },
   {
@@ -1858,7 +1858,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-Arecibo.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-Arecibo.ogg"
     }
   },
   {
@@ -1868,7 +1868,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/CarbonBasedLifeforms-Accede.ogg"
+      filename = "__ParanoidalMusic__/drd/CarbonBasedLifeforms-Accede.ogg"
     }
   },
   {
@@ -1878,7 +1878,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/FabbroSunscopeProject-FindYourStrength.ogg"
+      filename = "__ParanoidalMusic__/drd/FabbroSunscopeProject-FindYourStrength.ogg"
     }
   },
   {
@@ -1888,7 +1888,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/FakeCinema-DreamState.ogg"
+      filename = "__ParanoidalMusic__/drd/FakeCinema-DreamState.ogg"
     }
   },
   {
@@ -1898,7 +1898,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/FeylnTristanKlampert-Halcyon.ogg"
+      filename = "__ParanoidalMusic__/drd/FeylnTristanKlampert-Halcyon.ogg"
     }
   },
   {
@@ -1908,7 +1908,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/FranzEmerald-CrystalCaves.ogg"
+      filename = "__ParanoidalMusic__/drd/FranzEmerald-CrystalCaves.ogg"
     }
   },
   {
@@ -1918,7 +1918,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Harax-Laeda.ogg"
+      filename = "__ParanoidalMusic__/drd/Harax-Laeda.ogg"
     }
   },
   {
@@ -1928,7 +1928,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/LiftChain-Kiwi.ogg"
+      filename = "__ParanoidalMusic__/drd/LiftChain-Kiwi.ogg"
     }
   },
   {
@@ -1938,7 +1938,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Matador-Maddox.ogg"
+      filename = "__ParanoidalMusic__/drd/Matador-Maddox.ogg"
     }
   },
   {
@@ -1948,7 +1948,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Modeplex-Jupiter.ogg"
+      filename = "__ParanoidalMusic__/drd/Modeplex-Jupiter.ogg"
     }
   },
   {
@@ -1958,7 +1958,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Oscuro-UnderTheSameSky.ogg"
+      filename = "__ParanoidalMusic__/drd/Oscuro-UnderTheSameSky.ogg"
     }
   },
   {
@@ -1968,7 +1968,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Phelian-Liturgy.ogg"
+      filename = "__ParanoidalMusic__/drd/Phelian-Liturgy.ogg"
     }
   },
   {
@@ -1978,7 +1978,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/RobertMason-Freehand.ogg"
+      filename = "__ParanoidalMusic__/drd/RobertMason-Freehand.ogg"
     }
   },
   {
@@ -1988,7 +1988,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/SubZero-DarkSciFiWinter.ogg"
+      filename = "__ParanoidalMusic__/drd/SubZero-DarkSciFiWinter.ogg"
     }
   },
   {
@@ -1998,7 +1998,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/THEN_MiaMendi-CollapsingSky.ogg"
+      filename = "__ParanoidalMusic__/drd/THEN_MiaMendi-CollapsingSky.ogg"
     }
   },
   {
@@ -2008,7 +2008,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/ValeskaRautenberg-Wandering.ogg"
+      filename = "__ParanoidalMusic__/drd/ValeskaRautenberg-Wandering.ogg"
     }
   },
   {
@@ -2018,7 +2018,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Vibrasphere-Ensueno.ogg"
+      filename = "__ParanoidalMusic__/drd/Vibrasphere-Ensueno.ogg"
     }
   },
   {
@@ -2028,7 +2028,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/Vibrasphere-NorthernSunset.ogg"
+      filename = "__ParanoidalMusic__/drd/Vibrasphere-NorthernSunset.ogg"
     }
   },
   {
@@ -2038,7 +2038,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/WeAreAllAstronauts-Ether.ogg"
+      filename = "__ParanoidalMusic__/drd/WeAreAllAstronauts-Ether.ogg"
     }
   },
   {
@@ -2048,7 +2048,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/uenn-asteroid.ogg"
+      filename = "__ParanoidalMusic__/drd/uenn-asteroid.ogg"
     }
   },
   {
@@ -2058,7 +2058,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/OrbOfCreation-Ambience2.ogg"
+      filename = "__ParanoidalMusic__/drd/OrbOfCreation-Ambience2.ogg"
     }
   },
   {
@@ -2068,7 +2068,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/OrbOfCreation-Ambience3.ogg"
+      filename = "__ParanoidalMusic__/drd/OrbOfCreation-Ambience3.ogg"
     }
   },
   {
@@ -2078,7 +2078,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/OrbOfCreation-CreatingTime.ogg"
+      filename = "__ParanoidalMusic__/drd/OrbOfCreation-CreatingTime.ogg"
     }
   },
   {
@@ -2088,7 +2088,7 @@ data:extend(
     planet = "nauvis",
     sound =
     {
-      filename = "__music-new__/drd/venus_theory-icarus.ogg"
+      filename = "__ParanoidalMusic__/drd/venus_theory-icarus.ogg"
     }
   }
 })
