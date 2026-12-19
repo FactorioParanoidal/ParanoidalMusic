@@ -8,7 +8,7 @@ local function insert_track(name, filename, streamer)
       type = "ambient-sound",
       name = name,
       track_type = "main-track",
-      planet = "nauvis",
+      planets = {"nauvis"},
       sound =
       {
         filename = "__ParanoidalMusic__/drd/" .. filename

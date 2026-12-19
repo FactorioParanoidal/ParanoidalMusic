@@ -4,6 +4,6 @@
   "title": "ParanoidalMusic",
   "author": "VA",
   "description": "If you need more than vanilla music to hear. About 200 tracks",
-  "factorio_version": "2.0",
+  "factorio_version": "2.1",
   "dependencies": ["base"]
 }

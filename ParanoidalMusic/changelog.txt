@@ -1,0 +1,4 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.6
+  Changes:
+    - Updated for Factorio 2.1: ambient tracks are assigned to Nauvis using the planets field.
